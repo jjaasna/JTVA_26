@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>2c54b59e-40ec-4616-a043-ea704e4aff32</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>too_2_1.py</StartupFile>
+    <StartupFile>riietus_parandatud.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -23,6 +23,7 @@
   <ItemGroup>
     <Compile Include="JTVA_26.py" />
     <Compile Include="too_2_1.py" />
+    <Compile Include="riietus_parandatud.py" />
     <Compile Include="töö_1_1.py" />
     <Compile Include="vigade_otsing.py" />
   </ItemGroup>
