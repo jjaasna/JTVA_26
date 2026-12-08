@@ -11,7 +11,7 @@ A = int(input("Sisesta naturaalarv A: "))
 summa = 0
 arv = 1
 if arv >=1:
-    while arv<=A:
+    while arv<=A: #while tingimus
         summa += arv
         arv += 1
     print(f"summa on {summa}.")
