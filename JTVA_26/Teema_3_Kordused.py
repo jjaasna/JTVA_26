@@ -13,7 +13,7 @@ while arv<=30:
     if arv%2==1:
         print(arv)
     arv += 1
-# while ilma tingimuseta, lõpmatu tsükkel
+# while ilma tingimuseta, lõpmamtu tsükkel
 arv = 1
 while True:
     if arv%2==1:
@@ -27,4 +27,4 @@ for arv in range(1, 31):
     if arv%2==1:
         print(arv)
 for arv in range(1, 31, 2):
-    print(arv)
+    print
