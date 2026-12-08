@@ -2,7 +2,7 @@
 taisarvude_summa = 0
 for i in range(15):
     arv = float(input("Sisesta arv: " + str(i + 1) + ": "))
-    if arv.is_integer():
+    if arv.is_integer(): 
         taisarvude_summa += 1
 print("Täisarve oli: ", taisarvude_summa)
 
@@ -20,19 +20,35 @@ else:
 
 #3. ül, Sisestatakse 8 arvu. Leia nende korrutis (ainult positiivsete arvude puhul).
 korrutis = 1
+#tsükkel küsib 8 arvu
 for i in range(8):
+    #sisestad arvu.
     arv = float(input("Sisesta arv " + str(i + 1) + ": "))
+    #korrutab ainult positiivsed arvud
     if arv > 0:
-        korrutis *= arv
+        korrutis *= arv 
 print("Positiivsete arvude korrutis:", korrutis)
 
 
 #4. ül, Koosta programm, mis väljastab ekraanile arvude ruudud vahemikus 10 kuni 20.
-for i in range(10, 21):
-    print(i, "ruut on", i**2)
+for i in range(10, 21):  # Tsükkel käib läbi arvud 10 kuni 20
+    print(i, "ruut on", i**2) # Väljastab arvu ja selle ruudu i**2 tähendab i astmes 2
+
 
 #17. ül,Kirjuta programm, mis väljastab kasutaja valitud arvu korrutustabeli järgmisel kujul:
-arv = int(input("Sisesta arv: ")) #Küsib arvu ning int teiseldab täisarvuks
+arv = int(input("Sisesta arv: ")) 
 
-for i in range (1, 10): #arvud 1-9
+    
+while True: # Küsime arvu seni, kuni kasutaja sisestab korrektse täisarvu
+    try:
+        arv = int(input("Sisesta arv: ")) #Küsib arvu ning int teiseldab täisarvuks
+        # Kui teisendus õnnestus, väljume tsüklist
+        break
+    except ValueError:
+        # Teisendus ebaõnnestus, küsime uuesti
+        print("Vigane sisend! Palun sisesta täisarv.")
+
+# Tsükkel käib läbi arvud 1 kuni 9
+for i in range(1, 10):
+    # Väljastame rea kujul "arv*i=tulemus"
     print(f"{arv}*{i}={arv * i}") #koostab reakujul ,ex: 2*1=2
