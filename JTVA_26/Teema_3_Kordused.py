@@ -1,4 +1,4 @@
-#Väljastame paaritud arvud kuni 30.
+#VÃ¤ljastame paaritud arvud kuni 30.
 # while tingimusega
 
 arv = 1
@@ -13,16 +13,16 @@ while arv<=30:
     if arv%2==1:
         print(arv)
     arv += 1
-# while ilma tingimuseta, lõpmamtu tsükkel
+# while ilma tingimuseta, lÃµpmatu tsÃ¼kkel
 arv = 1
 while True:
     if arv%2==1:
         print (arv)
     arv += 1
-    if arv>30: #break #kui arv võrdne 31ga töötab ikka.
-        break #saab ka ühele reale panna eelmisega.
+    if arv>30: #break #kui arv vÃµrdne 31ga tÃ¶Ã¶tab ikka.
+        break #saab ka Ã¼hele reale panna eelmisega.
 
-#for tsükliga
+#for tsÃ¼kliga
 for arv in range(1, 31):
     if arv%2==1:
         print(arv)
