@@ -93,5 +93,5 @@ while arv > 0: # iga ringiga võetakse viimane number ning liidetakse summale, k
 
 print("Summa =", summa)
 
-print("Korrutis =", korrutis)
+print("Korrutis =", korrutis) # 
 
