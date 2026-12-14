@@ -25,7 +25,7 @@ print("Summa on", summa)
 #3. ül programm genereerib juhusliku täisarvu vahemikus 0–100. Kasutaja peab selle ära arvama kuni 10 katsega. Pärast iga vale katset ütleb programm, kas otsitav arv on suurem või väiksem. Kui kasutaja 10 katsega ära ei arva, kuvatakse õige vastus.
 arv = random.randint(0, 100) # võtab juhusliku arvu vahemikus 0 kuni 100
 
-for katse in range(1, 11): # katse 1 kuni 10 # for tsükkel annab 10 katset 
+for katse in range(1, 11): # katse 1 kuni 10 # for tsükkel annab 10 katsett
 
     pakkumine = int(input(f"Katse {katse}/10. Paku arv: ")) # pakud arve
 
